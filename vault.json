@@ -1,0 +1,19 @@
+{
+  "master_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+  "entries": [
+    {
+      "site": "1",
+      "username": "asd",
+      "cipher": "Z0FBQUFBQm9uT1A2bFhBR0xDNmIycFMzRGQ4Tk5XU0NpaTVGTzN5T25BUW1HenYtc2FOWll1VE9NNDZEQ1RaN1pjUC1RS19ydUhIVGFJNk1yTk91S3Zla0xkMGhnTm1wd3c9PQ==",
+      "nonce": null,
+      "mode": "fernet"
+    },
+    {
+      "site": "2",
+      "username": "",
+      "cipher": "Z0FBQUFBQm9uT1FUZzMxUFhQdFhSQTFJV3pXUjhfY3VhNlcyemJzWURKYVJ5cFFQcXVMV3dOQ3laN0JubXVidWxvMjFmRXpJbVRNNXVRdVBydzN3aEVWbkpXUFEtenQ3Y0E9PQ==",
+      "nonce": null,
+      "mode": "fernet"
+    }
+  ]
+}
